@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heagg"
+version = "0.1.0"
+description = "HE-AGG: Homomorphic Encryption for Privacy-Preserving Aggregation of EV Charging Load Predictions in V2G Networks"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rodney Donald Hounkanrin" },
+    { name = "Lin Lu" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Real data/model artifacts -- don't commit large binaries or anything
+# derived from an API token
+data/*.parquet
+data/*.pkl
+checkpoints/*.pt
+results/*.csv
+figures/*.png
+
+# keep directory placeholders
+!data/.gitkeep
+!checkpoints/.gitkeep
+!results/.gitkeep
+!figures/.gitkeep
+
+.env
+
+data/_acn_static_repo/
